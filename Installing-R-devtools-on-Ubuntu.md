@@ -28,7 +28,7 @@ For example GastroGraph's RS3 for connecting to Amazon S3.
 
 Use the command line approach noted above to install the package as root
 ```bash
-$ sudo su - -c "R -e \"devtools::install_github("Gastrograph/RS3")\""
+$ sudo su - -c "R -e \"devtools::install_github('Gastrograph/RS3')\""
 ```
 
 
