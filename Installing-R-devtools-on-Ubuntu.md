@@ -14,3 +14,9 @@ $ sudo apt-get install libxml2-dev
 #Install/update dev tools
 $ sudo apt-get install r-base-devel
 ```
+
+Then it is possible to install devtools using the R console:
+```r
+install.packages("devtools")
+```
+
